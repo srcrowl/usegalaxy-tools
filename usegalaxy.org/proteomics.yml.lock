@@ -92,6 +92,7 @@ tools:
 - name: openms_featurefindermultiplex
   owner: galaxyp
   revisions:
+  - 6e63111c9500
   - 9876bda3ec53
   - c9b2a5022d9e
   tool_panel_section_id: proteomics

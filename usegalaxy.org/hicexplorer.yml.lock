@@ -9,6 +9,7 @@ tools:
   - 01c37e54e86e
   - 952abbc4b1de
   - c3ffb2c1e314
+  - e0bf4c323e9d
   - fb7068d30ec9
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -27,6 +28,7 @@ tools:
   - 163fd744e235
   - 1a31e75e979e
   - 23b8d6b8960c
+  - 8287cffbc375
   - cab616fe7e64
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -214,6 +216,7 @@ tools:
   owner: bgruening
   revisions:
   - 32173084d53f
+  - 3f55296daae6
   - 55b013e59018
   - 908fa330b93b
   - c261b6b05ee3
@@ -241,6 +244,7 @@ tools:
   owner: bgruening
   revisions:
   - 11fa44ee0603
+  - 25c8de0997f8
   - 977dc15add20
   - 9d93c8fbe0a6
   - f72063d9426b
@@ -353,6 +357,7 @@ tools:
   revisions:
   - 11a3385e03b5
   - 1d201e8378b3
+  - ad32b4b3d438
   - cef9fb4ece1c
   - d890828ab02a
   tool_panel_section_id: hicexplorer

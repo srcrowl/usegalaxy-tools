@@ -212,6 +212,7 @@ tools:
   revisions:
   - 10d8b43176a9
   - 4d2b77fd7a28
+  - af2839737b00
   - fc36cfd19834
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
@@ -857,6 +858,7 @@ tools:
 - name: qcxms_production_run
   owner: recetox
   revisions:
+  - 1c7e10729065
   - 69ba95cdcff2
   - cbe34f060712
   tool_panel_section_id: chemicaltoolbox
