@@ -6,6 +6,7 @@ tools:
 - name: mothur_taxonomy_to_krona
   owner: iuc
   revisions:
+  - 599a975715e3
   - 696ed5c6d1f0
   - 71e7d93a593e
   - a97107cc4c93
@@ -42,6 +43,7 @@ tools:
   - 583af69719db
   - ac151f3a8f94
   - ba2b321b6b64
+  - eed489dde742
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_biom_info
@@ -125,6 +127,7 @@ tools:
 - name: mothur_summary_tax
   owner: iuc
   revisions:
+  - 52e28d1e8375
   - 5eb0f670aa35
   - a7e1d78c70f5
   - c07510858fb0
@@ -188,6 +191,7 @@ tools:
   - 53cbf80d4a65
   - 618bf5d295e7
   - 68c20caae797
+  - 7e27cf4fa457
   - 99c44fc3cd32
   - ccdcfd746250
   tool_panel_section_id: mothur
@@ -257,6 +261,7 @@ tools:
   revisions:
   - 03dd3c928d65
   - 27171cf0b8ba
+  - 5de9855eed8b
   - 5ff10ccd7100
   - c3f0b847dc40
   - ddda05cfccb4
@@ -300,12 +305,14 @@ tools:
   - 2531a323f0c2
   - 7b6e00f6c21f
   - 9ac808d4e0b5
+  - fa64419e15e7
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_remove_otus
   owner: iuc
   revisions:
   - 0e73681a7cdc
+  - 1153fd88c575
   - 2a833eb1005c
   - 38c03ac3d622
   - 6bdb704814f4
@@ -330,6 +337,7 @@ tools:
   - 380e75c0ae8e
   - 5a41ab037c7c
   - 947faa8b3205
+  - e6290eeb5ce2
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_remove_groups
@@ -339,6 +347,7 @@ tools:
   - 3fac82ad3f01
   - 498dc0671d9e
   - 7c5b7dddd02e
+  - 7e119e16cb77
   - b0748ba87fba
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -439,6 +448,7 @@ tools:
   - 46689a444f2b
   - 7474b222205d
   - 74d1b765843b
+  - 7b53214626db
   - b931ab1fb5da
   - ee26037477a1
   tool_panel_section_id: mothur
@@ -496,6 +506,7 @@ tools:
 - name: mothur_normalize_shared
   owner: iuc
   revisions:
+  - 10178bdd6d28
   - 5e94c135ef00
   - a89fbfe8386f
   - a8bc62f05cfa
@@ -631,6 +642,7 @@ tools:
 - name: mothur_make_fastq
   owner: iuc
   revisions:
+  - 0de0656e4960
   - 1684157db3c1
   - 4287ded138de
   - e6a7eaf1923d
@@ -652,6 +664,7 @@ tools:
   owner: iuc
   revisions:
   - 00dd059b77e5
+  - 119d48343c71
   - 4b72b6c43327
   - 4e9136c2c4c3
   - 7238968f58f7
@@ -722,6 +735,7 @@ tools:
 - name: mothur_homova
   owner: iuc
   revisions:
+  - 56466d789ff4
   - 68005ede9e6e
   - 89054fe2207f
   - 8ebe74ce080b
@@ -782,6 +796,7 @@ tools:
   owner: iuc
   revisions:
   - 1593a3542944
+  - 47502b14e7b7
   - 6b3130958acc
   - 7756edb68ddc
   - b07e7be6326a
@@ -812,6 +827,7 @@ tools:
   - 1e1a6eaae624
   - 305ce07a4b16
   - 648b3da84b07
+  - e2e18ab5193e
   - f821624d355c
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -858,6 +874,7 @@ tools:
   - 07d9a6a72e6d
   - 7f479eedd900
   - 80b791e2a7bd
+  - 9199f35aa534
   - bb8b69e90604
   - ee13e5a4f9f3
   tool_panel_section_id: mothur
@@ -877,6 +894,7 @@ tools:
   revisions:
   - 03af14e245fb
   - b1c35f71607f
+  - ccf561067548
   - cfeef38a433e
   - dd84e5f5eeaa
   - e4d70a26c19f
@@ -1027,6 +1045,7 @@ tools:
   - 03b02c255008
   - 0968daa9b52f
   - 1ba1fe2a0438
+  - 46a3c9bb1409
   - 9db54b02c49d
   - b030bd08117b
   tool_panel_section_id: mothur
@@ -1078,6 +1097,7 @@ tools:
   - 5ea1f1f9d801
   - 6366f4483b35
   - c31bcc652db3
+  - c5a17a10bb99
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_cluster_split
@@ -1086,6 +1106,7 @@ tools:
   - 19f45bdbffd9
   - 1b7fd1678230
   - 2c02989afecb
+  - 804f10bca5c8
   - a54f91ad1c84
   - a9924d4f538f
   - c697df7d7a48
@@ -1109,12 +1130,14 @@ tools:
   - 97ac7726c985
   - 9bae6b20ed44
   - a649d3ca67b7
+  - b2f4e5d28381
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_clearcut
   owner: iuc
   revisions:
   - 20e764494303
+  - 75546bbc441b
   - 7ad44d831a1f
   - a735e855f28f
   - ad924a6328cc
@@ -1124,6 +1147,7 @@ tools:
   owner: iuc
   revisions:
   - 17081663ab68
+  - 576d044cbbc0
   - 5d8809423177
   - 931e9b25e81d
   - fec1c905cb22
@@ -1136,6 +1160,7 @@ tools:
   - 2f5d4d86eb9a
   - 5da484e2c7a4
   - 65b370206748
+  - 7aa4cfb71009
   - 8ca80de3f4ef
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -1197,6 +1222,7 @@ tools:
   - 17df89a5847b
   - 54bc4863eb3d
   - 6db50600493e
+  - 7c829f0cd2c7
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_chimera_check
@@ -1251,6 +1277,7 @@ tools:
   revisions:
   - 389ac95dc2f5
   - 58b8ae43d27f
+  - 59348d18af13
   - 5aa5d26efeea
   - 8642712a607c
   - d0074e20ae76
