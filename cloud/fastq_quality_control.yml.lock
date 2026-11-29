@@ -14,6 +14,7 @@ tools:
   - 9a913cdee30e
   - a7e081ceb76a
   - abfd8a6544d7
+  - ca7fced90f71
   - df99138d2776
   - e4dd4c0622f6
   - f7e2f1eb3a16
@@ -30,6 +31,7 @@ tools:
   - 350c736075eb
   - 65b93b623c77
   - a626e8c0e1ba
+  - bca43867b6f4
   - c59d48774d03
   - d60c3f704da0
   - dbf9c561ef29
@@ -51,6 +53,7 @@ tools:
 - name: trimmomatic
   owner: pjbriggs
   revisions:
+  - 835d5ebf270d
   - b9aaed85cbd1
   - d94aff5ee623
   tool_panel_section_id: fastq_quality_control

@@ -7,6 +7,7 @@ tools:
   owner: iuc
   revisions:
   - 6d5c8a6ceea0
+  - cfe8742b704e
   - eaa563bd535a
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -60,12 +61,14 @@ tools:
   revisions:
   - 3f3e247c053d
   - c2ef298da409
+  - d8b0de0554a9
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: busco
   owner: iuc
   revisions:
   - 2babe6d5c561
+  - 4443b4dda2e9
   - 4e70d88adf2f
   - c5a90fa4b8dd
   tool_panel_section_id: annotation

@@ -14,6 +14,7 @@ tools:
   revisions:
   - 19ece8afbaab
   - 30a201c9c310
+  - 950ea24d0079
   tool_panel_section_id: sam_bam
   tool_panel_section_label: SAM/BAM
 - name: samtools_view
@@ -33,6 +34,7 @@ tools:
   owner: devteam
   revisions:
   - 2899e5b8c52a
+  - 2b901d1b7aef
   - 30388d878f81
   - 85e38b31e8b3
   - df41198e970c
