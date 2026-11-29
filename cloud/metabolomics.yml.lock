@@ -43,6 +43,7 @@ tools:
   owner: recetox
   revisions:
   - 1b4881c150cc
+  - eea4113efc99
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: mfassignr_recal
@@ -73,6 +74,7 @@ tools:
   owner: lecorguille
   revisions:
   - 3990a65b45a4
+  - 734dfb2af03a
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_merge
@@ -103,6 +105,7 @@ tools:
   owner: melpetera
   revisions:
   - 2e580585782e
+  - 757b6dcfe32a
   - ec75de7f1e08
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
@@ -134,6 +137,7 @@ tools:
   owner: recetox
   revisions:
   - 3f54cd56a65e
+  - 63273927b45d
   - 8537763e4713
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
